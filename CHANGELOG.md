@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/nickersan/tn-query-java/compare/v1.0.0...v1.0.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update tn-parent to 4.4.0 ([#7](https://github.com/nickersan/tn-query-java/issues/7)) ([4cc26ea](https://github.com/nickersan/tn-query-java/commit/4cc26ea1adc12d1e293f3ae40284fe86f811642d))
+
 ## 1.0.0 (2025-07-19)
 
 
